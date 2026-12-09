@@ -5,7 +5,7 @@
 
   <img src="https://img.shields.io/npm/v/@kodamera/sanity-plugin-lucide-icon-picker" alt="npm version" />
   <img src="https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Sanity-F03E2F?logo=sanity&logoColor=white" alt="Sanity" />
+  <img src="https://img.shields.io/badge/Sanity%20Studio-v6.10%2B%20%7C%20v7-F03E2F?logo=sanity&logoColor=white" alt="Sanity Studio v6.10+ and v7" />
   <img src="https://img.shields.io/npm/l/@kodamera/sanity-plugin-lucide-icon-picker?style&color=5D6D7E" alt="MIT License" />
 
   <br>
